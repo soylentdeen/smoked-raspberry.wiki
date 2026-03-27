@@ -8,7 +8,9 @@
 
 | Number | Requirement |
 |--------------------| ------------|
-| 1. | SR shall have 2 cavity temperature sensors and 2 food temperature sensors |
-| 1. | SR shall have the ability to adjust the flow of exhaust |
-| 3. | SR shall have the ability to control the flow of air into the smoker |
-| 4. | SR shall be 
+| 1. | System Capabilities |
+|   1. | SR shall have 2 cavity temperature sensors and 2 food temperature sensors |
+| 2. | Airflow Measurement | 
+|   1 | SR shall have the ability to adjust the flow of exhaust |
+|   1. | SR shall have the ability to control the flow of air into the smoker |
+| 4. | SR shall be |
