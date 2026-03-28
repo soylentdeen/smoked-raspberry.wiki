@@ -1,6 +1,7 @@
 The Smoked Berry smoker will be made from an off-set wood smoker.
 
 Temperature Sensors - [DS18B20 Temperature Sensor](https://www.circuitbasics.com/raspberry-pi-ds18b20-temperature-sensor-tutorial/)
+
 Food Thermometer -
 
 PWM Fan - [san ace 60T fan 9GT0612P4G001](https://www.sanyodenki.com/archive/document/product/cooling/San_Ace_M0011876.pdf)
