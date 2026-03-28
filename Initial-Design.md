@@ -5,6 +5,6 @@ Food Thermometer -
 
 PWM Fan - [san ace 60T fan 9GT0612P4G001](https://www.sanyodenki.com/archive/document/product/cooling/San_Ace_M0011876.pdf)
 
-DIN Rail - 
+[DIN Rail Mounts for PCB boards](https://amzn.eu/d/0gQfhffw)
 
 Box with DIN Rail - [Amazon](https://amzn.eu/d/06Xht1PQ)
