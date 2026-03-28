@@ -1,11 +1,4 @@
 
-
-1. System Capabilities
-1. Temperature Measurement
-1. Temperature Management
-1. Airflow Measurement
-1. Airflow Management
-
 | Number | Requirement |
 |--------------------| ------------|
 | 1. | System Capabilities |
