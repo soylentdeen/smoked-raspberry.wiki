@@ -11,3 +11,5 @@ PWM Fan - [san ace 60T fan 9GT0612P4G001](https://www.sanyodenki.com/archive/doc
 [DIN Rail Mounts for PCB boards](https://amzn.eu/d/0gQfhffw) - €7,89
 
 Box with DIN Rail - [Amazon](https://amzn.eu/d/06Xht1PQ) - €9,49
+
+[High-Torque Servo motor](https://amzn.eu/d/00IGMsCS) to close/open the vent on the top of the smoker.  How much torque is necessary?
