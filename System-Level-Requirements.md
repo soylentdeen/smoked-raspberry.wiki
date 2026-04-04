@@ -8,6 +8,7 @@
 | 2. | Thermal Requirements |
 | 2.1 | The smoker shall have 2 cavity temperature sensors |
 | 2.2 | The smoker shall have 2 food thermometers |
+| 2.3 | The smoker shall have 2 sensor which determine the state of the lids 
 | 3. | Airflow Requirements | 
 |   3.1 | SR shall have the ability to adjust the flow of exhaust |
 |   3.2 | SR shall have the ability to control the flowrate of air into the smoker |
